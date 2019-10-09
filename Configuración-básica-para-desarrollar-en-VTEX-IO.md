@@ -67,6 +67,6 @@ Donde **{workspace}** es el *workspace* que acaba de crear (**examplename**) y *
 Simplemente puede ejecutar *vtex browseen* su terminal para abrir automáticamente su navegador en la ```https://{workspace}-{account}.myvtex.com.```
 ¡Hecho! Puede comenzar a desarrollar su tienda en **VTEX IO**.
 
-### Referencias
+# Referencias
 - **[VTEX IO - Getting Started](https://help.vtex.com/tracks/vtex-io-getting-started--2qYWraccosS2ayg2kusaUo/1LSy4Gkvo4saEQa2OMqC4q)**
 - **[VTEX IO Toolbelt](https://github.com/vtex/toolbelt)**
