@@ -1,5 +1,6 @@
+<img src="https://www.kudosestudio.com/wp-content/uploads/2017/04/logo.png" width="70">
 <p align="center">
-<img src="https://vtex.com/wp-content/uploads/2019/08/logo-footer.svg" width="100">.
+<img src="https://vtex.com/wp-content/uploads/2019/08/logo-footer.svg" width="100">
 </p>
 
 ## VTEX IO
