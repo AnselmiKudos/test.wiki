@@ -13,7 +13,7 @@
 - [Posibles errores](#errores).
   - [Error vtex.store-sitemap](#1-error-vtexstore-sitemap).
   - [Error de rutas](#2-error-de-rutas). 
-- [Referencias](#Referencias).
+- [Referencias](#closed_book-referencias).
 
 # Getting started
 Cualquier desarrollo en VTEX IO comienza con Toolbelt , nuestra CLI (interfaz de línea de comando) que le permite iniciar sesión, desarrollar nuevas aplicaciones y administrar las ya instaladas.
