@@ -91,4 +91,4 @@ En el store-theme no trae por completo las rutas, así que se tiene agregar la r
 
 # Referencias
 - **[VTEX IO - Getting Started](https://help.vtex.com/tracks/vtex-io-getting-started--2qYWraccosS2ayg2kusaUo/1LSy4Gkvo4saEQa2OMqC4q)**
-- **[VTEX IO Toolbelt](https://github.com/vtex/toolbelt)**
+- **[VTEX IO Toolbelt](https://github.com/vtex/toolbelt)*
