@@ -10,7 +10,7 @@ Si no lo tiene instalado, puede incluirlo con [node](https://nodejs.org/):
  - [Linux](https://nodejs.org/en/download/package-manager/)
  - [Mac and Windows](https://nodejs.org/en/download/)
 
-## Instalacion de VTEX Toolbelt
+# Instalación de VTEX Toolbelt
 
 Se recomienda que lo instale globalmente usando `yarn`:
 
@@ -34,6 +34,24 @@ $ vtex login {account}
 Se debe de remplazar **{account}** con el nombre de la cuenta VTEX en la que está trabajando. En este caso **vtex login kudosestudio** 
 
 Cuando haya iniciado sesión, puede usar el comando **vtex whoami** para descubrir qué cuenta y espacio de trabajo está utilizando el terminal.
+
+# Creando tu propio espacio de trabajo
+Cuando se usa **VTEX IO**, cualquier interacción con una cuenta ocurre en un espacio de trabajo . Cuando inicia sesión en una tienda, se encuentra automáticamente en su espacio de trabajo maestro, lo que significa que está en la versión disponible para el usuario final. Por lo tanto, recuerde siempre crear un espacio de trabajo de desarrollo utilizando el comando *vtex use* cuando quiera probar una nueva configuración.
+
+```sh
+$ vtex use {examplename}
+```
+
+Esto cambia su *Toolbelt* a un workspace llamado **examplename** y lo crea si aún no existe.
+
+Después de crear su propio espacio de trabajo de desarrollo, puede ir a su tienda accediendo a:
+
+https: // {workspace} - {account} .myvtex.com
+
+Donde {workspace} es el espacio de trabajo que acaba de crear y {account} es el nombre de la cuenta en la que está trabajando.
+
+Consejo: simplemente puede ejecutar *vtex browseen* su terminal para abrir automáticamente su navegador en la https://{workspace}-{account}.myvtex.com.
+¡Hecho! Puede comenzar a desarrollar su tienda en **VTEX IO**.
 
 ### INFORMACIÓN
 - **[VTEX IO Toolbelt](https://github.com/vtex/toolbelt)**
