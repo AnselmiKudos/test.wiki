@@ -71,7 +71,7 @@ https: // {workspace} - {account} .myvtex.com
 
 Donde **{workspace}** es el *workspace* que acaba de crear (**examplename**) y **{account}** es el nombre de la cuenta en la que está trabajando (**kudosestudio**).
 #### NOTA:
-Simplemente puede ejecutar *vtex browseen* su terminal para abrir automáticamente su navegador en la ```https://{workspace}-{account}.myvtex.com.```
+Simplemente puede ejecutar *vtex browseen* su terminal para abrir automáticamente su navegador en la ```https://{workspace}-{account}.myvtex.com.``` <br>
 ¡Hecho! Puede comenzar a desarrollar su tienda en **VTEX IO**.
 
 # Errores
@@ -89,6 +89,7 @@ vtex install vtex.store-sitemap
 ### 2. Error de rutas
 En el store-theme no trae por completo las rutas, así que se tiene agregar la ruta faltante en router.js. En este enlace encontrara las rutas por defecto del store-theme [https://github.com/vtex-apps/store/blob/master/store/routes.json](https://github.com/vtex-apps/store/blob/master/store/routes.json)
 
-# Referencias
+
+# :closed_book: Referencias
 - **[VTEX IO - Getting Started](https://help.vtex.com/tracks/vtex-io-getting-started--2qYWraccosS2ayg2kusaUo/1LSy4Gkvo4saEQa2OMqC4q)**
 - **[VTEX IO Toolbelt](https://github.com/vtex/toolbelt)*
