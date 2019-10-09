@@ -1,5 +1,6 @@
+<img src="https://www.kudosestudio.com/wp-content/uploads/2017/04/logo.png" width="70">
 <p align="center">
-<img src="https://vtex.com/wp-content/uploads/2019/08/logo-footer.svg" width="100">.
+<img src="https://vtex.com/wp-content/uploads/2019/08/logo-footer.svg" width="100">
 </p>
 
 # Getting started
@@ -54,7 +55,7 @@ https: // {workspace} - {account} .myvtex.com
 
 Donde **{workspace}** es el *workspace* que acaba de crear (**examplename**) y **{account}** es el nombre de la cuenta en la que está trabajando (**kudosestudio**).
 
-NOTA:
+#### NOTA:
 Simplemente puede ejecutar *vtex browseen* su terminal para abrir automáticamente su navegador en la ```https://{workspace}-{account}.myvtex.com.```
 ¡Hecho! Puede comenzar a desarrollar su tienda en **VTEX IO**.
 
