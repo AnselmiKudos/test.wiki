@@ -46,7 +46,7 @@ $ vtex use {examplename}
 </p>
 
 ```sh
-Esto cambia su **Toolbelt** a un workspace llamado **examplename** y lo crea si aún no existe.
+Esto cambia su Toolbelt a un workspace llamado examplename y lo crea si aún no existe.
 ```
 
 Después de crear su propio workspace, puede ir a su tienda accediendo a:
