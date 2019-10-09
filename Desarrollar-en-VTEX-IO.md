@@ -87,7 +87,7 @@ Se soluciona instalando la dependencia strore-sitemap de la siguiente manera:
 vtex install vtex.store-sitemap
 ```
 ### 2. Error de rutas
-En el store-theme no trae por completo las rutas, así que se tiene agregar la ruta faltante en router.js. En este enlace encontrara las rutas por defecto del store-theme [https://github.com/vtex-apps/store/blob/master/store/routes.json](https://github.com/vtex-apps/store/blob/master/store/routes.json)
+En el **store-theme** no trae por completo las rutas, así que se tiene agregar la ruta faltante en **router.js**. En este enlace encontrara las rutas por defecto del **store-theme** <br>[https://github.com/vtex-apps/store/blob/master/store/routes.json](https://github.com/vtex-apps/store/blob/master/store/routes.json)
 
 
 # :closed_book: Referencias
