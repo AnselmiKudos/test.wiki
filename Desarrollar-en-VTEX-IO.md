@@ -10,7 +10,9 @@
 - [Iniciar sesión](#iniciar-sesión).
 - [Creando tu propio workspace](#creando-tu-propio-workspace).
 - [Abrir tu tienda](#abrir-tu-tienda).
-- [Posibles errores](#posibles-errores).
+- [Posibles errores](#errores).
+  - [Error vtex.store-sitemap](#1-error-vtexstore-sitemap).
+  - [Error de rutas](#2-error-de-rutas). 
 - [Referencias](#Referencias).
 
 # Getting started
@@ -73,7 +75,7 @@ Simplemente puede ejecutar *vtex browseen* su terminal para abrir automáticamen
 ¡Hecho! Puede comenzar a desarrollar su tienda en **VTEX IO**.
 
 # Errores
-### 1. ERROR vtex.store-sitemap
+### 1. Error vtex.store-sitemap
 Al ingresar en tu tienda, le mostrara el siguiente mensaje:
 ```
 error: App build failed with message: The following peer dependency should be installed: vtex.store-sitemap@1.x (from app: kudosestudio.store-theme@0.1.0 -> vtex.store@2.62.0)
@@ -84,7 +86,7 @@ Se soluciona instalando la dependencia strore-sitemap de la siguiente manera:
 ```sh
 vtex install vtex.store-sitemap
 ```
-### 2. ERROR de rutas
+### 2. Error de rutas
 En el store-theme no trae por completo las rutas, así que se tiene agregar la ruta faltante en router.js. En este enlace encontrara las rutas por defecto del store-theme [https://github.com/vtex-apps/store/blob/master/store/routes.json](https://github.com/vtex-apps/store/blob/master/store/routes.json)
 
 # Referencias
