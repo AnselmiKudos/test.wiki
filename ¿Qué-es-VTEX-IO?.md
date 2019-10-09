@@ -7,6 +7,8 @@ Es un entorno de desarrollo por la plataforma VTEX basado en [serverless computi
 
 VTEX IO se ejecuta en un [Cloud native](https://www.aplyca.com/es/blog/cloud-native). Básicamente, esto significa que no se ejecuta en dos entornos diferentes, uno local y otro en un servidor en la nube.
 
+## GUIA
+- **[Configuración básica para desarrollar en VTEX IO]()**
 ### INFORMACION
 - **[vtex.io](https://vtex.io/) - Official site**
 - **[Serverless](https://www.cloudflare.com/learning/serverless/what-is-serverless/) - Acerca de Serverless**
