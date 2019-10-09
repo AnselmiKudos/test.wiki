@@ -10,7 +10,8 @@
 - [Iniciar sesión](#iniciar-sesión).
 - [Creando tu propio workspace](#creando-tu-propio-workspace).
 - [Abrir tu tienda](#abrir-tu-tienda).
-- [Referencias](#Referencias)
+- [Posibles errores](#posibles-errores).
+- [Referencias](#Referencias).
 
 # Getting started
 Cualquier desarrollo en VTEX IO comienza con Toolbelt , nuestra CLI (interfaz de línea de comando) que le permite iniciar sesión, desarrollar nuevas aplicaciones y administrar las ya instaladas.
@@ -61,12 +62,30 @@ Esto cambia su Toolbelt a un workspace llamado examplename y lo crea si aún no 
 
 # Abrir tu tienda
 Después de crear su propio workspace, puede ir a su tienda accediendo a:<br>
-```https: // {workspace} - {account} .myvtex.com```
+
+```
+https: // {workspace} - {account} .myvtex.com
+```
 
 Donde **{workspace}** es el *workspace* que acaba de crear (**examplename**) y **{account}** es el nombre de la cuenta en la que está trabajando (**kudosestudio**).
 #### NOTA:
 Simplemente puede ejecutar *vtex browseen* su terminal para abrir automáticamente su navegador en la ```https://{workspace}-{account}.myvtex.com.```
 ¡Hecho! Puede comenzar a desarrollar su tienda en **VTEX IO**.
+
+# Errores
+### 1. ERROR vtex.store-sitemap
+Al ingresar en tu tienda, le mostrara el siguiente mensaje:
+```
+error: App build failed with message: The following peer dependency should be installed: vtex.store-sitemap@1.x (from app: kudosestudio.store-theme@0.1.0 -> vtex.store@2.62.0)
+error: Failed to get resolved dependencies for app store-theme@0.1.0. vtex.builder-hub@0.175.4
+error: Request failed with status code 500 vtex.builder-hub@0.175
+```
+Se soluciona instalando la dependencia strore-sitemap de la siguiente manera:
+```sh
+vtex install vtex.store-sitemap
+```
+### 2. ERROR de rutas
+En el store-theme no trae por completo las rutas, así que se tiene agregar la ruta faltante en router.js. En este enlace encontrara las rutas por defecto del store-theme [https://github.com/vtex-apps/store/blob/master/store/routes.json](https://github.com/vtex-apps/store/blob/master/store/routes.json)
 
 # Referencias
 - **[VTEX IO - Getting Started](https://help.vtex.com/tracks/vtex-io-getting-started--2qYWraccosS2ayg2kusaUo/1LSy4Gkvo4saEQa2OMqC4q)**
