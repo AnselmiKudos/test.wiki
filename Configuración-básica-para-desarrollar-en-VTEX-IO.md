@@ -3,6 +3,14 @@
 <img src="https://vtex.com/wp-content/uploads/2019/08/logo-footer.svg" width="100">
 </p>
 
+## Tabla de contenido
+
+- [Getting started](#getting-started).
+- [Instalación de VTEX Toolbelt](#instalaci%C3%B3n-de-vtex-toolbelt).
+- [Iniciar sesión](#iniciar-sesión).
+- [Creando tu propio workspace](#creando-tu-propio-workspace).
+- [Abrir tu tienda](#abrir-tu-tienda).
+- [Referencias](#Referencias)
 # Getting started
 Cualquier desarrollo en VTEX IO comienza con Toolbelt , nuestra CLI (interfaz de línea de comando) que le permite iniciar sesión, desarrollar nuevas aplicaciones y administrar las ya instaladas.
 
@@ -36,7 +44,7 @@ Se debe de remplazar **{account}** con el nombre de la cuenta VTEX en la que est
 
 Cuando haya iniciado sesión, puede usar el comando **vtex whoami** para descubrir qué cuenta y espacio de trabajo está utilizando el terminal.
 
-# Creando tu propio espacio de trabajo
+# Creando tu propio workspace
 Cuando se usa **VTEX IO**, cualquier interacción con una cuenta ocurre en un espacio de trabajo . Cuando inicia sesión en una tienda, se encuentra automáticamente en su espacio de trabajo maestro, lo que significa que está en la versión disponible para el usuario final. Por lo tanto, recuerde siempre crear un espacio de trabajo de desarrollo utilizando el comando *vtex use* cuando quiera probar una nueva configuración.
 
 ```sh
@@ -50,15 +58,15 @@ $ vtex use {examplename}
 Esto cambia su Toolbelt a un workspace llamado examplename y lo crea si aún no existe.
 ```
 
+# Abrir tu tienda
 Después de crear su propio workspace, puede ir a su tienda accediendo a:
 https: // {workspace} - {account} .myvtex.com
 
 Donde **{workspace}** es el *workspace* que acaba de crear (**examplename**) y **{account}** es el nombre de la cuenta en la que está trabajando (**kudosestudio**).
-
 #### NOTA:
 Simplemente puede ejecutar *vtex browseen* su terminal para abrir automáticamente su navegador en la ```https://{workspace}-{account}.myvtex.com.```
 ¡Hecho! Puede comenzar a desarrollar su tienda en **VTEX IO**.
 
-### INFORMACIÓN
+### Referencias
 - **[VTEX IO - Getting Started](https://help.vtex.com/tracks/vtex-io-getting-started--2qYWraccosS2ayg2kusaUo/1LSy4Gkvo4saEQa2OMqC4q)**
 - **[VTEX IO Toolbelt](https://github.com/vtex/toolbelt)**
