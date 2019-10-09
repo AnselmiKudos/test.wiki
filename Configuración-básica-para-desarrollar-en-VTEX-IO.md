@@ -44,8 +44,9 @@ $ vtex use {examplename}
 <p align="center">
 <img src="https://user-images.githubusercontent.com/52087100/63979000-30899300-ca8e-11e9-9d9d-234e31ac45f7.png" width="100%">
 </p>
-```plain
-# Esto cambia su *Toolbelt* a un workspace llamado **examplename** y lo crea si aún no existe.
+
+```sh
+Esto cambia su **Toolbelt** a un workspace llamado **examplename** y lo crea si aún no existe.
 ```
 
 Después de crear su propio workspace, puede ir a su tienda accediendo a:
@@ -57,4 +58,5 @@ Consejo: simplemente puede ejecutar *vtex browseen* su terminal para abrir autom
 ¡Hecho! Puede comenzar a desarrollar su tienda en **VTEX IO**.
 
 ### INFORMACIÓN
+- **[VTEX IO - Getting Started](https://help.vtex.com/tracks/vtex-io-getting-started--2qYWraccosS2ayg2kusaUo/1LSy4Gkvo4saEQa2OMqC4q)**
 - **[VTEX IO Toolbelt](https://github.com/vtex/toolbelt)**
