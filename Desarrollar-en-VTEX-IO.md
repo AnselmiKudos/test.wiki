@@ -3,7 +3,7 @@
 <img src="https://vtex.com/wp-content/uploads/2019/08/logo-footer.svg" width="100">
 </p>
 
-## Tabla de contenido
+# :pushpin: Tabla de contenido
 
 - [Getting started](#getting-started).
 - [Instalación de VTEX Toolbelt](#instalaci%C3%B3n-de-vtex-toolbelt).
@@ -11,6 +11,7 @@
 - [Creando tu propio workspace](#creando-tu-propio-workspace).
 - [Abrir tu tienda](#abrir-tu-tienda).
 - [Referencias](#Referencias)
+
 # Getting started
 Cualquier desarrollo en VTEX IO comienza con Toolbelt , nuestra CLI (interfaz de línea de comando) que le permite iniciar sesión, desarrollar nuevas aplicaciones y administrar las ya instaladas.
 
