@@ -1,0 +1,1 @@
+Configuración básica para desarrollar en VTEX IO
