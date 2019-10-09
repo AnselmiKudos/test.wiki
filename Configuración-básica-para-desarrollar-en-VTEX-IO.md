@@ -52,9 +52,10 @@ Esto cambia su **Toolbelt** a un workspace llamado **examplename** y lo crea si 
 Después de crear su propio workspace, puede ir a su tienda accediendo a:
 https: // {workspace} - {account} .myvtex.com
 
-Donde {workspace} es el workspace que acaba de crear (**examplename**) y {account} es el nombre de la cuenta en la que está trabajando (**kudosestudio**).
+Donde **{workspace}** es el *workspace* que acaba de crear (**examplename**) y **{account}** es el nombre de la cuenta en la que está trabajando (**kudosestudio**).
 
-Consejo: simplemente puede ejecutar *vtex browseen* su terminal para abrir automáticamente su navegador en la https://{workspace}-{account}.myvtex.com.
+NOTA:
+Simplemente puede ejecutar *vtex browseen* su terminal para abrir automáticamente su navegador en la ```https://{workspace}-{account}.myvtex.com.```
 ¡Hecho! Puede comenzar a desarrollar su tienda en **VTEX IO**.
 
 ### INFORMACIÓN
