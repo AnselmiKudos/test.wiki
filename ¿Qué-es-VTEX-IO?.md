@@ -11,7 +11,7 @@ VTEX IO se ejecuta en un [Cloud native](https://www.aplyca.com/es/blog/cloud-nat
 - **[Configuración básica para desarrollar en VTEX IO](https://github.com/AnselmiKudos/test/wiki/Configuraci%C3%B3n-b%C3%A1sica-para-desarrollar-en-VTEX-IO)**
 - **[Configuración básica para desarrollar en VTEX IO](https://github.com/AnselmiKudos/test/wiki/Configuraci%C3%B3n-b%C3%A1sica-para-desarrollar-en-VTEX-IO)**
 
-### INFORMACION
+### Otras referencias
 - **[vtex.io](https://vtex.io/) - Official site**
 - **[Serverless](https://www.cloudflare.com/learning/serverless/what-is-serverless/) - Acerca de Serverless**
 - **[Cloud Native](https://www.aplyca.com/es/blog/cloud-native) - Acerca de Cloud Native**
