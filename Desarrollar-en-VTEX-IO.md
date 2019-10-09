@@ -60,7 +60,7 @@ Esto cambia su Toolbelt a un workspace llamado examplename y lo crea si aún no 
 ```
 
 # Abrir tu tienda
-Después de crear su propio workspace, puede ir a su tienda accediendo a:
+Después de crear su propio workspace, puede ir a su tienda accediendo a:<br>
 ```https: // {workspace} - {account} .myvtex.com```
 
 Donde **{workspace}** es el *workspace* que acaba de crear (**examplename**) y **{account}** es el nombre de la cuenta en la que está trabajando (**kudosestudio**).
